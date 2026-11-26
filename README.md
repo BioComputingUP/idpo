@@ -26,7 +26,6 @@ More information can be found at the [DisProt Ontology Page](https://disprot.org
 The latest version of the ontology can always be found at:
 
 http://purl.obolibrary.org/obo/idpo.owl
-(Note: this PURL will resolve once the request has been approved by the OBO Foundry.)
 
 
 ### Editors' version
